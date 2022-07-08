@@ -51,9 +51,12 @@
 > git clone 한 modakbest 폴더 선택 > next > bitcampfire 만 (Maven이라고 붙어있는거) 체크하고 Finish
 => import 완료
 #### 8. git clone한 modakbest 로 들어가서 .gitignore 들어가서 #yujin과 같이 아래에 #본인이름(본인이름아니여도 상관x) 추가하고 저장
-git bash에서 아래 세가지 명령문 실행	(git bash에서 붙여넣기는 shift +insert)
+git bash에서 아래 세가지 명령문 실행(git bash에서 붙여넣기는 shift +insert)
+<br>
 `git rm -r --cache .` 
+<br>
 `git add .`
+<br>
 `git commit -m "Apply .gitignore"`
 
 #### 9. STS에서 프로젝트 우클릭 maven > update project 클릭
