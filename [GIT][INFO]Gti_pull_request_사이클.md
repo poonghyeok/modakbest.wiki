@@ -1,10 +1,12 @@
-<<22.07.06 풍혁작성>>
-@@@@GIT 언제 어디서 어떻게 망할지 모르니 ""수정을 한 뒤"" 최신 프로젝트를 백업해놓는다.@@@@
+### <<22.07.06 풍혁작성>><br>
+
+***
+
+@@@@GIT 언제 어디서 어떻게 망할지 모르니 ""수정을 한 뒤"" 최신 프로젝트를 백업해놓는다.@@@@ <br>
 @@@@Github 와 Local 모두 branch가 지금 어디인지 항상항상항상항상 두세번씩 확인한다. (branch 실수하는 사람 바로 역적) @@@@
 
-전체 merge가 완료되었습니다 모두들 고생하셨습니다!
-	
-1.본인 github repository main branch에서 fetch upstream 을 한다.
+***	
+#### 1.본인 github repository main branch에서 fetch upstream 을 한다.
 =>( git hub main branch 동일한 version 으로 만들기)
 2.git을 clone 하고 있는 ( .git 파일이 있는 곳) 에서 git bash 를 실행하고 local main branch 에서 git pull을 한다. 
 =>github repository 에 존재하는 커밋 내역들을 내 로컬 깃으로 불러들이기
