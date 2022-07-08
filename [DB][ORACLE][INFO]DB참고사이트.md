@@ -8,10 +8,13 @@
 <br>
 [커뮤니티 기본 DB 테이블 2(user 없음)](https://www.erdcloud.com/d/Meei8uBY6g45NEHcf)
 <br>
-[DB설계툴](https://aquerytool.com/?demo=y)
+[JSP커뮤니티](https://www.erdcloud.com/d/EW2p52zxRMvM8JtcS)
 <br>
-[DB설계툴](https://aquerytool.com/?demo=y)
+[여행커뮤니티](https://www.erdcloud.com/d/N2DPuov7preyWrAqn)
 <br>
-[DB설계툴](https://aquerytool.com/?demo=y)
+[게임커뮤니티](https://www.erdcloud.com/d/xSv3cXL2HhWPqhnqH)
 <br>
-
+[컴정 커뮤니티](https://www.erdcloud.com/d/jSDPFSbETLmG2kaFJ)
+<br>
+[CRUD 프로젝트](https://www.erdcloud.com/d/LRWdbMwnzkzRx5Ttd)
+<br>
