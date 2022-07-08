@@ -34,7 +34,7 @@
 
 ***
 
-<<공통>>
+### <<공통>>
 #### 에러 상황 : branch 이름이 main|MERGING이 뜬다. + git status 를 했을 때 대충 .gitignore를 merging 하라고 나온다 
 => .gitignore를 이미 가지고 있는 상태에서 새로 프로젝트를 clone 하시는 분이 ignore를 커밋하기 위해 내용을 추가한게 merge가 되서 충돌이 발생하는 경우라고 생각합니다. 
 <br>
