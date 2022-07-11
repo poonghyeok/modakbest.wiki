@@ -27,6 +27,7 @@ START WITH 1
 INCREMENT BY 1;
 /
 
+=========== 풍혁2220711 : 일단 트리거는 생성하지 않겠습니다. ===============
 CREATE OR REPLACE TRIGGER BOARD_QNA_AI_TRG
 BEFORE INSERT ON BOARD_QNA
 REFERENCING NEW AS NEW FOR EACH ROW
@@ -36,7 +37,7 @@ INTO :NEW.board_id
 FROM DUAL;
 END;
 /
-
+=========== 풍혁2220711 : 일단 트리거는 생성하지 않겠습니다. ===============
 --DROP TRIGGER BOARD_QNA_AI_TRG;
 /
 
