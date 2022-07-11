@@ -17,7 +17,7 @@ board_vote_cnt        INT               DEFAULT 0 NULL,
 board_view_cnt        INT               DEFAULT 0 NULL,
 board_cmt_cnt         INT               DEFAULT 0 NULL,
 board_selected_ans    INT               DEFAULT 0 NOT NULL,
-bqna_date_created     DATE              NULL,
+board_date_created     DATE              NULL,
 PRIMARY KEY (board_id)
 )
 /
