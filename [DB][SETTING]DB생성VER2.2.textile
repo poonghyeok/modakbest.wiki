@@ -498,7 +498,7 @@ COMMENT ON COLUMN CLASS.class_class IS '반 이름'
 /
 
 -- COMMENT Table Create SQL
-CREATE TABLE COMMENT
+CREATE TABLE COMMENT2
 (
 cmt_id              INT               NOT NULL,
 cmt_uid             INT               NOT NULL,
