@@ -5,20 +5,21 @@
 <br>
 ##### ajax json parameter 에서 async 속성을 false로 한다면, ajax도 동기적 처리가 되므로 코드를 순서대로 처리할 수 있게 됩니다.
 <br>
+
 ```javascript
 $.ajax({
-		type : 'post',
-		url : '/semiproject/comment/getCommentListByBoardId',
-		data : {'cmt_bid' : $('#board_id').val()},
-		dataType : 'json',
-		async : false,
-		success : function(data){
-			console.log(JSON.stringify(data));
-			jsonArrayToCommentList(data);
-		},
-		error : function(err){
-			console.log(err);
-		}
-	})
+type : 'post',
+url : '/semiproject/comment/getCommentListByBoardId',
+data : {'cmt_bid' : $('#board_id').val()},
+dataType : 'json',
+async : false,
+success : function(data){
+console.log(JSON.stringify(data));
+jsonArrayToCommentList(data);
+},
+error : function(err){
+console.log(err);
+}
+})
 ```
   
