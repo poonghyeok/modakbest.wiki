@@ -5,7 +5,7 @@
 <br>
 ##### ajax json parameter 에서 async 속성을 false로 한다면, ajax도 동기적 처리가 되므로 코드를 순서대로 처리할 수 있게 됩니다.
 <br>
-```
+```javascript
 $.ajax({
 		type : 'post',
 		url : '/semiproject/comment/getCommentListByBoardId',
