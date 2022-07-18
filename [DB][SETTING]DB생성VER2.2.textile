@@ -506,7 +506,7 @@ cmt_uid             INT               NOT NULL,
 cmt_cateid          INT               NOT NULL,
 cmt_bid             INT               NOT NULL,
 cmt_content         VARCHAR2(4000)    DEFAULT '0' NULL,
-cmt_date_created    INT               DEFAULT 0 NULL,
+cmt_date_created    DATE NULL,
 PRIMARY KEY (cmt_id)
 )
 /
