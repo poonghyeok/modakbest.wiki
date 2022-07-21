@@ -619,6 +619,7 @@ COMMENT ON COLUMN BOARD_CLASS.board_cmt_cnt IS '댓글수'
 COMMENT ON COLUMN BOARD_CLASS.board_date_created IS '작성일'
 /
 
+-- VOTE VOTE_BOARD_CLASS Table Create SQL
 CREATE TABLE VOTE_BOARD_CLASS
 (
 vote_id        INT    NOT NULL,
@@ -629,5 +630,28 @@ PRIMARY KEY (vote_id)
 );
 
 CREATE SEQUENCE VOTE_BOARD_CLASS_SEQ
+START WITH 1
+INCREMENT BY 1;
+
+
+-- BOARD_AdminNotice Table Create SQL
+CREATE TABLE BOARD_AdminNotice
+(
+board_id              INT               NOT NULL,
+board_uid             INT               NOT NULL,
+board_cateid          INT               NOT NULL,
+board_title           VARCHAR2(255)     NULL,
+board_content         VARCHAR2(4000)    NULL,
+board_vote_cnt        INT               DEFAULT 0 NULL,
+board_view_cnt        INT               DEFAULT 0 NULL,
+board_cmt_cnt         INT               DEFAULT 0 NULL,
+board_selected_ans    INT               DEFAULT 0 NOT NULL,
+board_date_created     DATE              NULL,
+PRIMARY KEY (board_id)
+);
+
+
+
+CREATE SEQUENCE BOARD_SEQ
 START WITH 1
 INCREMENT BY 1;
