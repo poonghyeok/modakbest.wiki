@@ -619,4 +619,15 @@ COMMENT ON COLUMN BOARD_CLASS.board_cmt_cnt IS '댓글수'
 COMMENT ON COLUMN BOARD_CLASS.board_date_created IS '작성일'
 /
 
- 
+CREATE TABLE VOTE_BOARD_CLASS
+(
+vote_id        INT    NOT NULL,
+vote_uid       INT    NOT NULL,
+vote_classid    INT    NOT NULL,
+vote_bid       INT    NOT NULL,
+PRIMARY KEY (vote_id)
+);
+
+CREATE SEQUENCE VOTE_BOARD_CLASS_SEQ
+START WITH 1
+INCREMENT BY 1;
